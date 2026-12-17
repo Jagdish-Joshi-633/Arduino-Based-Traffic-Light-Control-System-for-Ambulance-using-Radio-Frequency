@@ -1,0 +1,651 @@
+{
+  "version": 1,
+  "author": "Jagdish Joshi",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-mega",
+      "id": "mega",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_s1r",
+      "top": 10,
+      "left": 640,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_s1r",
+      "top": -20,
+      "left": 735,
+      "attrs": {
+        "color": "red",
+        "label": "S1 red"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_s1y",
+      "top": 10,
+      "left": 830,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_s1y",
+      "top": -20,
+      "left": 925,
+      "attrs": {
+        "color": "yellow",
+        "label": "S1 yellow"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_s1g",
+      "top": 10,
+      "left": 1020,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_s1g",
+      "top": -20,
+      "left": 1115,
+      "attrs": {
+        "color": "green",
+        "label": "S1 green"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_s2r",
+      "top": 105,
+      "left": 640,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_s2r",
+      "top": 75,
+      "left": 735,
+      "attrs": {
+        "color": "red",
+        "label": "S2 red"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_s2y",
+      "top": 105,
+      "left": 830,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_s2y",
+      "top": 75,
+      "left": 925,
+      "attrs": {
+        "color": "yellow",
+        "label": "S2 yellow"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_s2g",
+      "top": 105,
+      "left": 1020,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_s2g",
+      "top": 75,
+      "left": 1115,
+      "attrs": {
+        "color": "green",
+        "label": "S2 green"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_s3r",
+      "top": 200,
+      "left": 640,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_s3r",
+      "top": 170,
+      "left": 735,
+      "attrs": {
+        "color": "red",
+        "label": "S3 red"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_s3y",
+      "top": 200,
+      "left": 830,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_s3y",
+      "top": 170,
+      "left": 925,
+      "attrs": {
+        "color": "yellow",
+        "label": "S3 yellow"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_s3g",
+      "top": 200,
+      "left": 1020,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_s3g",
+      "top": 170,
+      "left": 1115,
+      "attrs": {
+        "color": "green",
+        "label": "S3 green"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_s4r",
+      "top": 295,
+      "left": 640,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_s4r",
+      "top": 265,
+      "left": 735,
+      "attrs": {
+        "color": "red",
+        "label": "S4 red"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_s4y",
+      "top": 295,
+      "left": 830,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_s4y",
+      "top": 265,
+      "left": 925,
+      "attrs": {
+        "color": "yellow",
+        "label": "S4 yellow"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_s4g",
+      "top": 295,
+      "left": 1020,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_s4g",
+      "top": 265,
+      "left": 1115,
+      "attrs": {
+        "color": "green",
+        "label": "S4 green"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_lane1",
+      "top": 400,
+      "left": 640,
+      "attrs": {
+        "color": "red",
+        "label": "Lane 1 ambulance"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_pd1",
+      "top": 490,
+      "left": 630,
+      "attrs": {
+        "value": "10000"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_lane2",
+      "top": 400,
+      "left": 790,
+      "attrs": {
+        "color": "red",
+        "label": "Lane 2 ambulance"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_pd2",
+      "top": 490,
+      "left": 780,
+      "attrs": {
+        "value": "10000"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_lane3",
+      "top": 400,
+      "left": 940,
+      "attrs": {
+        "color": "red",
+        "label": "Lane 3 ambulance"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_pd3",
+      "top": 490,
+      "left": 930,
+      "attrs": {
+        "value": "10000"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_lane4",
+      "top": 400,
+      "left": 1090,
+      "attrs": {
+        "color": "red",
+        "label": "Lane 4 ambulance"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_pd4",
+      "top": 490,
+      "left": 1080,
+      "attrs": {
+        "value": "10000"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "txt1",
+      "top": -60,
+      "left": 640,
+      "attrs": {
+        "text": "Traffic signals S1-S4 (R, Y, G)"
+      }
+    },
+    {
+      "type": "wokwi-text",
+      "id": "txt2",
+      "top": 370,
+      "left": 640,
+      "attrs": {
+        "text": "Push buttons = HT12D outputs D8-D11 (hold = ambulance signal)"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "mega:4",
+      "r_s1r:1",
+      "red",
+      []
+    ],
+    [
+      "r_s1r:2",
+      "led_s1r:A",
+      "red",
+      []
+    ],
+    [
+      "led_s1r:C",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "mega:3",
+      "r_s1y:1",
+      "gold",
+      []
+    ],
+    [
+      "r_s1y:2",
+      "led_s1y:A",
+      "gold",
+      []
+    ],
+    [
+      "led_s1y:C",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "mega:2",
+      "r_s1g:1",
+      "green",
+      []
+    ],
+    [
+      "r_s1g:2",
+      "led_s1g:A",
+      "green",
+      []
+    ],
+    [
+      "led_s1g:C",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "mega:5",
+      "r_s2r:1",
+      "red",
+      []
+    ],
+    [
+      "r_s2r:2",
+      "led_s2r:A",
+      "red",
+      []
+    ],
+    [
+      "led_s2r:C",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "mega:6",
+      "r_s2y:1",
+      "gold",
+      []
+    ],
+    [
+      "r_s2y:2",
+      "led_s2y:A",
+      "gold",
+      []
+    ],
+    [
+      "led_s2y:C",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "mega:7",
+      "r_s2g:1",
+      "green",
+      []
+    ],
+    [
+      "r_s2g:2",
+      "led_s2g:A",
+      "green",
+      []
+    ],
+    [
+      "led_s2g:C",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "mega:13",
+      "r_s3r:1",
+      "red",
+      []
+    ],
+    [
+      "r_s3r:2",
+      "led_s3r:A",
+      "red",
+      []
+    ],
+    [
+      "led_s3r:C",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "mega:12",
+      "r_s3y:1",
+      "gold",
+      []
+    ],
+    [
+      "r_s3y:2",
+      "led_s3y:A",
+      "gold",
+      []
+    ],
+    [
+      "led_s3y:C",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "mega:11",
+      "r_s3g:1",
+      "green",
+      []
+    ],
+    [
+      "r_s3g:2",
+      "led_s3g:A",
+      "green",
+      []
+    ],
+    [
+      "led_s3g:C",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "mega:10",
+      "r_s4r:1",
+      "red",
+      []
+    ],
+    [
+      "r_s4r:2",
+      "led_s4r:A",
+      "red",
+      []
+    ],
+    [
+      "led_s4r:C",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "mega:9",
+      "r_s4y:1",
+      "gold",
+      []
+    ],
+    [
+      "r_s4y:2",
+      "led_s4y:A",
+      "gold",
+      []
+    ],
+    [
+      "led_s4y:C",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "mega:8",
+      "r_s4g:1",
+      "green",
+      []
+    ],
+    [
+      "r_s4g:2",
+      "led_s4g:A",
+      "green",
+      []
+    ],
+    [
+      "led_s4g:C",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "mega:5V",
+      "btn_lane1:1.l",
+      "red",
+      []
+    ],
+    [
+      "btn_lane1:2.l",
+      "mega:A8",
+      "blue",
+      []
+    ],
+    [
+      "btn_lane1:2.l",
+      "r_pd1:1",
+      "blue",
+      []
+    ],
+    [
+      "r_pd1:2",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "mega:5V",
+      "btn_lane2:1.l",
+      "red",
+      []
+    ],
+    [
+      "btn_lane2:2.l",
+      "mega:A9",
+      "blue",
+      []
+    ],
+    [
+      "btn_lane2:2.l",
+      "r_pd2:1",
+      "blue",
+      []
+    ],
+    [
+      "r_pd2:2",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "mega:5V",
+      "btn_lane3:1.l",
+      "red",
+      []
+    ],
+    [
+      "btn_lane3:2.l",
+      "mega:A10",
+      "blue",
+      []
+    ],
+    [
+      "btn_lane3:2.l",
+      "r_pd3:1",
+      "blue",
+      []
+    ],
+    [
+      "r_pd3:2",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "mega:5V",
+      "btn_lane4:1.l",
+      "red",
+      []
+    ],
+    [
+      "btn_lane4:2.l",
+      "mega:A11",
+      "blue",
+      []
+    ],
+    [
+      "btn_lane4:2.l",
+      "r_pd4:1",
+      "blue",
+      []
+    ],
+    [
+      "r_pd4:2",
+      "mega:GND.1",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}
