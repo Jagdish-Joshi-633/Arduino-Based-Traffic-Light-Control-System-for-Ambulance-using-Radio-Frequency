@@ -6,8 +6,6 @@ An Arduino Mega 2560 traffic-signal controller that clears the way for emergency
 
 ![Model top view](Images/model_top_view.jpg)
 
-<!-- ADD: demo video saved as Project_Demonstration_Video.mp4, then uncomment the next line -->
-<!-- **Demo video:** [Watch the demo video](/Project_Demonstration_Video.mp4) -->
 <!-- ADD: Wokwi project link after you create the project, for example **Wokwi simulation:** https://wokwi.com/projects/XXXXXXXX -->
 
 ## Why this project
@@ -101,11 +99,6 @@ Tested as a small-scale model of a four-way junction. The transmitter and receiv
 3. Power the system from a solar battery instead of a 9 V battery
 4. Try other microcontrollers to cut processing time
 5. Work with the traffic authorities (RTO) to connect to real signal systems for large-scale use
-
-## Team
-Jagdish Joshi, Vaishnavi Shinde, Vikas Deshmukh, Vedant Kangune, Prathamesh Karpekar, Sushant Katkar, Tejas Kaware
-
-Guide: N. M. Dharmadhikari, First Year Engineering Department, Sinhgad College of Engineering, Pune
 
 ## Author
 **Jagdish Joshi**, B.E. Electronics & Telecommunication
